@@ -1,6 +1,6 @@
 {
 	"name": "@pixlcore/xyplug-ai",
-	"version": "1.0.10",
+	"version": "1.0.11",
 	"description": "An AI generation plugin for the xyOps workflow automation system.",
 	"author": "Joseph Huckaby <jhuckaby@pixlcore.com>",
 	"homepage": "https://github.com/pixlcore/xyplug-ai",
@@ -26,16 +26,16 @@
 		"llm"
 	],
 	"dependencies": {
-		"@ai-sdk/anthropic": "^4.0.1",
-		"@ai-sdk/cohere": "^4.0.1",
-		"@ai-sdk/deepseek": "^3.0.1",
-		"@ai-sdk/google": "^4.0.2",
-		"@ai-sdk/groq": "^4.0.1",
-		"@ai-sdk/mistral": "^4.0.1",
-		"@ai-sdk/openai": "^4.0.2",
-		"@ai-sdk/openai-compatible": "^3.0.1",
-		"@ai-sdk/xai": "^4.0.2",
-		"ai": "^7.0.4"
+		"@ai-sdk/anthropic": "^4.0.107",
+		"@ai-sdk/cohere": "^4.0.86",
+		"@ai-sdk/deepseek": "^3.0.89",
+		"@ai-sdk/google": "^4.0.125",
+		"@ai-sdk/groq": "^4.0.86",
+		"@ai-sdk/mistral": "^4.0.89",
+		"@ai-sdk/openai": "^4.0.122",
+		"@ai-sdk/openai-compatible": "^3.0.94",
+		"@ai-sdk/xai": "^4.0.59",
+		"ai": "^7.0.181"
 	},
 	"publishConfig": {
 		"access": "public"

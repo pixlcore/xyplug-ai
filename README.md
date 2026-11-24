@@ -37,11 +37,11 @@ The plugin uses a **Tool Select** menu to switch between two modes: **Text / JSO
 
 ### Text / JSON Generation
 
-- **AI Provider/Model**: Provider and model name in the form `provider/model` (e.g. `openai/gpt-5.5`, `anthropic/claude-sonnet-4-5`, `google/gemini-2.5-pro`). If you set **AI Base URL**, enter the model name only (no provider prefix).
+- **AI Provider/Model**: Provider and model name in the form `provider/model`. The default is `openai/gpt-6.2-sol`. If you set **AI Base URL**, enter the model ID your endpoint expects.
 - **AI Base URL**: Optional custom base URL for OpenAI-compatible endpoints (e.g. Ollama at `http://localhost:11434/v1`). When set, the plugin uses the local OpenAI-compatible provider and treats the model string as-is.
 - **Prompt**: The text prompt sent to the model.
 - **System Prompt**: Optional system prompt to include with the request.
-- **Temperature / Top P / Max Tokens**: Optional tuning parameters.
+- **Temperature / Top P / Max Tokens**: Optional tuning parameters. GPT-6.2 Sol does not support **Temperature** or **Top P**.
 - **Stop Sequences**: Optional list of stop sequences (comma separated).
 - **Expect JSON**: Fail the job if the response is not valid JSON.
 - **Timeout (ms)**: Maximum time to wait for the model response.
@@ -71,11 +71,10 @@ Text mode example parameters:
 
 ```
 Tool Select: Text / JSON Generation
-AI Provider/Model: openai/gpt-5.5
+AI Provider/Model: openai/gpt-6.2-sol
 Prompt: Write a haiku about automation.
 System Prompt: You are a helpful assistant.
-Temperature: 0.2
-Max Tokens: 128
+Max Tokens: 512
 ```
 
 OpenAI-compatible local example (e.g. Ollama):
@@ -109,7 +108,7 @@ Example input file for text generation:
 {
 	"params": {
 		"tool": "text",
-		"model": "openai/gpt-5.5",
+		"model": "openai/gpt-6.2-sol",
 		"prompt": "Return JSON with a greeting and a timestamp.",
 		"expect_json": true
 	}
